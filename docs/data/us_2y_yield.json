@@ -8,25 +8,15 @@
     "history_years": 5,
     "unit": "%",
     "formula": "yield_2y",
-    "updated_at": "2026-12-02T21:37:27+00:00",
+    "updated_at": "2026-12-04T01:05:10+00:00",
     "source": "FRED"
   },
   "latest": {
-    "date": "2026-12-01",
-    "value": 4.84,
-    "yield_2y": 4.84
+    "date": "2026-12-02",
+    "value": 4.86,
+    "yield_2y": 4.86
   },
   "data": [
-    {
-      "date": "2021-12-02",
-      "value": 0.63,
-      "yield_2y": 0.63
-    },
-    {
-      "date": "2021-12-03",
-      "value": 0.6,
-      "yield_2y": 0.6
-    },
     {
       "date": "2021-12-06",
       "value": 0.65,
@@ -6256,6 +6246,11 @@
       "date": "2026-12-01",
       "value": 4.84,
       "yield_2y": 4.84
+    },
+    {
+      "date": "2026-12-02",
+      "value": 4.86,
+      "yield_2y": 4.86
     }
   ]
 }
