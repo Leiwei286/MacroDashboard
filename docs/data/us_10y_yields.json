@@ -8,24 +8,17 @@
     "history_years": 5,
     "unit": "%",
     "formula": "nominal_yield",
-    "updated_at": "2026-12-08T10:55:58+00:00",
+    "updated_at": "2026-12-09T11:22:13+00:00",
     "source": "FRED"
   },
   "latest": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "value": 5.01,
     "nominal_yield": 5.01,
-    "tips_yield": 2.9,
-    "breakeven_inflation": 2.11
+    "tips_yield": 2.89,
+    "breakeven_inflation": 2.12
   },
   "data": [
-    {
-      "date": "2021-12-08",
-      "value": 1.52,
-      "nominal_yield": 1.52,
-      "tips_yield": -1.0,
-      "breakeven_inflation": 2.52
-    },
     {
       "date": "2021-12-09",
       "value": 1.49,
@@ -8747,6 +8740,13 @@
       "nominal_yield": 5.01,
       "tips_yield": 2.9,
       "breakeven_inflation": 2.11
+    },
+    {
+      "date": "2026-12-07",
+      "value": 5.01,
+      "nominal_yield": 5.01,
+      "tips_yield": 2.89,
+      "breakeven_inflation": 2.12
     }
   ]
 }
