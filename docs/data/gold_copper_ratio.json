@@ -8,14 +8,14 @@
     "history_years": 20,
     "unit": "倍",
     "formula": "gold / copper",
-    "updated_at": "2026-12-09T11:22:12+00:00",
+    "updated_at": "2026-12-10T14:28:16+00:00",
     "source": "Yahoo Finance / COMEX futures"
   },
   "latest": {
-    "date": "2026-12-09",
-    "value": 675.7045,
-    "gold": 3800.5,
-    "copper": 5.6245
+    "date": "2026-12-10",
+    "value": 678.3619,
+    "gold": 3793.3999,
+    "copper": 5.592
   },
   "data": [
     {
@@ -30200,9 +30200,15 @@
     },
     {
       "date": "2026-12-09",
-      "value": 675.7045,
-      "gold": 3800.5,
-      "copper": 5.6245
+      "value": 681.5094,
+      "gold": 3801.8,
+      "copper": 5.5785
+    },
+    {
+      "date": "2026-12-10",
+      "value": 678.3619,
+      "gold": 3793.3999,
+      "copper": 5.592
     }
   ]
 }
