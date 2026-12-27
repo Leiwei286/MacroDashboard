@@ -8,7 +8,7 @@
     "history_years": 20,
     "unit": "日元/美元",
     "formula": "usd_jpy",
-    "updated_at": "2026-12-26T05:53:11+00:00",
+    "updated_at": "2026-12-27T05:45:18+00:00",
     "source": "Yahoo Finance"
   },
   "latest": {
@@ -17,11 +17,6 @@
     "usd_jpy": 161.809
   },
   "data": [
-    {
-      "date": "2006-12-26",
-      "value": 119.12,
-      "usd_jpy": 119.12
-    },
     {
       "date": "2006-12-27",
       "value": 118.77,
