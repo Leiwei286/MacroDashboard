@@ -8,13 +8,13 @@
     "history_years": 20,
     "unit": "日元/美元",
     "formula": "usd_jpy",
-    "updated_at": "2026-12-30T06:27:06+00:00",
+    "updated_at": "2026-12-31T06:21:54+00:00",
     "source": "Yahoo Finance"
   },
   "latest": {
-    "date": "2026-12-30",
-    "value": 162.469,
-    "usd_jpy": 162.469
+    "date": "2026-12-31",
+    "value": 162.415,
+    "usd_jpy": 162.415
   },
   "data": [
     {
@@ -25939,8 +25939,13 @@
     },
     {
       "date": "2026-12-30",
-      "value": 162.469,
-      "usd_jpy": 162.469
+      "value": 162.736,
+      "usd_jpy": 162.736
+    },
+    {
+      "date": "2026-12-31",
+      "value": 162.415,
+      "usd_jpy": 162.415
     }
   ]
 }
