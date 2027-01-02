@@ -8,7 +8,7 @@
     "history_years": 20,
     "unit": "倍",
     "formula": "gold / copper",
-    "updated_at": "2027-01-01T06:55:09+00:00",
+    "updated_at": "2027-01-02T06:15:16+00:00",
     "source": "Yahoo Finance / COMEX futures"
   },
   "latest": {
